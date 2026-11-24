@@ -2,6 +2,13 @@
   "_nota": "Eventi della pagina formazione.ideandum.com/eventi-passati/. Il più recente in alto. Dopo una modifica: python3 scripts/genera_eventi_passati.py, poi commit e push. 'slug' facoltativo = cartella della landing spostata in eventi-passati/<slug>/.",
   "eventi": [
     {
+      "data_iso": "2026-11-24",
+      "data": "24 Novembre 2026",
+      "titolo": "Ogni chiamata ha una risposta, anche quando lo studio è chiuso",
+      "sottotitolo": "GAIA risponde quando la segreteria è occupata, in pausa o a casa: così nessun paziente resta senza risposta",
+      "slug": "ai-gaia"
+    },
+    {
       "data_iso": "2026-11-17",
       "data": "17 Novembre 2026",
       "titolo": "Tanto le riunioni non servono a niente.",
