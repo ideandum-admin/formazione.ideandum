@@ -985,6 +985,27 @@
       .auth-stats { gap: 16px; }
       .plat-stats { gap: 24px; }
     }
+
+    /* ── BANNER BLACK FRIDAY 2026 (si nasconde da solo dopo il 30/11/2026) ── */
+    .bf-banner { display:flex; align-items:center; gap:32px; background:var(--white); border:2px solid var(--accent); border-radius:var(--r-lg); padding:28px 32px; margin:0 0 40px; box-shadow:0 0 0 4px var(--accent-pale), var(--shadow-sm); text-decoration:none; color:var(--black); transition:box-shadow .2s, transform .2s; }
+    .bf-banner:hover { box-shadow:0 0 0 4px var(--accent-pale), var(--shadow-md); transform:translateY(-1px); }
+    .bf-banner-txt { flex:1 1 auto; min-width:0; }
+    .bf-eyebrow { font-family:var(--f-body); font-size:12px; font-weight:700; letter-spacing:1.5px; text-transform:uppercase; color:var(--accent); margin-bottom:8px; }
+    .bf-title { font-family:var(--f-title); font-size:26px; font-weight:700; line-height:1.2; margin-bottom:8px; }
+    .bf-title em { font-style:normal; color:var(--accent); }
+    .bf-sub { font-family:var(--f-body); font-size:14px; color:var(--text-mid); line-height:1.5; margin-bottom:16px; }
+    .bf-btn { display:inline-block; background:var(--accent); color:var(--white); font-family:var(--f-body); font-size:15px; font-weight:700; padding:12px 22px; border-radius:999px; transition:background .2s; }
+    .bf-banner:hover .bf-btn { background:var(--accent-dark); }
+    .bf-ticket { flex:0 0 220px; background:var(--black); color:var(--white); border-radius:var(--r-md); padding:18px 20px; text-align:left; }
+    .bf-ticket-k { font-family:var(--f-body); font-size:10px; font-weight:700; letter-spacing:1.5px; text-transform:uppercase; color:var(--accent); }
+    .bf-ticket-n { font-family:var(--f-title); font-size:44px; font-weight:700; line-height:1; margin:8px 0 4px; white-space:nowrap; }
+    .bf-ticket-n span { font-size:15px; font-weight:600; }
+    .bf-ticket-code { display:inline-block; margin-top:10px; border-top:1px dashed var(--accent); padding-top:10px; font-family:var(--f-body); font-size:13px; font-weight:700; letter-spacing:2px; color:var(--accent); }
+    @media (max-width: 760px) {
+      .bf-banner { flex-direction:column; align-items:stretch; gap:18px; padding:22px 20px; margin-bottom:28px; }
+      .bf-title { font-size:21px; }
+      .bf-ticket { flex:none; }
+    }
   </style>
 </head>
 <body>
@@ -1215,6 +1236,24 @@
   </nav>
 
   <div class="plat-body">
+
+    <!-- ── BANNER BLACK FRIDAY 2026 ── -->
+    <a id="bf-banner" class="bf-banner" href="https://ideandum.com/generare-valore-black-friday/?utm_source=piattaforma&amp;utm_medium=banner&amp;utm_campaign=black_friday_2026" target="_blank" rel="noopener">
+      <div class="bf-banner-txt">
+        <div class="bf-eyebrow">Black Friday · solo fino a lunedì 30 novembre</div>
+        <div class="bf-title">Per la <em>prima volta</em>, un voucher da 300&nbsp;€ per Generare Valore 2027</div>
+        <div class="bf-sub">Valido per una delle prime 3 edizioni 2027 · 50 crediti ECM · una sola iscrizione per 3 persone del team</div>
+        <span class="bf-btn">Scarica il voucher →</span>
+      </div>
+      <div class="bf-ticket" aria-hidden="true">
+        <div class="bf-ticket-k">Voucher Black Friday</div>
+        <div class="bf-ticket-n">300&nbsp;€ <span>di voucher</span></div>
+        <div class="bf-ticket-code">GV27 - BLACK</div>
+      </div>
+    </a>
+    <script>
+      (function(){ try { if (Date.now() > new Date('2026-11-30T23:59:59+01:00').getTime()) { var b=document.getElementById('bf-banner'); if (b) b.remove(); } } catch(e){} })();
+    </script>
 
     <!-- ── IN EVIDENZA ── -->
     <div class="featured-section" id="webinar">
