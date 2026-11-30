@@ -1,0 +1,43 @@
+{
+  "slug": "paziente-chatgpt",
+  "event_id": "Webinar - 2026.12.15 - Paziente e ChatGPT",
+  "event_name_extended": "Paziente e ChatGPT",
+  "titolo": "Dottore, dottore, devo fare un impianto… me lo ha detto ChatGPT!",
+  "sottotitolo": "Il paziente arriva in prima visita con la diagnosi dell'intelligenza artificiale: come accoglierlo senza braccio di ferro e restare il suo punto di riferimento",
+  "data": "2026-12-15",
+  "ora": "13:00",
+  "relatori": [
+    {
+      "foto": "/_assets/img/Armida-Parigi.webp",
+      "nome": "Armida Parigi"
+    },
+    {
+      "foto": "/_assets/img/chiara-tessarotto.jpg",
+      "nome": "Chiara Tessarotto"
+    }
+  ],
+  "testo": "Il \"Dottor Google\" appartiene ormai al passato: oggi in prima visita i pazienti arrivano già con **una diagnosi pronta, un piano di trattamento suggerito e una certezza fornita dall'Intelligenza Artificiale**. Ma **come si gestisce in poltrona il paziente che si fida più di un algoritmo che della tua esperienza clinica?**\n\nIn questo webinar affronteremo con taglio pratico e strategico una delle sfide più attuali per lo studio odontoiatrico moderno. Analizzeremo come **trasformare quella che sembra una fastidiosa obiezione in un'opportunità di relazione**, evitando il braccio di ferro con il paziente e ristabilendo i giusti ruoli.\n\nUn incontro indispensabile per chi vuole governare il cambiamento tecnologico **senza perdere la propria centralità come medico e punto di riferimento**.",
+  "argomenti": [
+    {
+      "titolo": "Pazienti dall'intelligenza artificiale: vale la pena acquisirli?",
+      "descrizione": "Chi sono i pazienti che arrivano dopo aver chiesto all'intelligenza artificiale, cosa cercano e perché possono diventare una risorsa per lo studio."
+    },
+    {
+      "titolo": "Come farsi citare dall'intelligenza artificiale",
+      "descrizione": "Cosa succede quando un paziente chiede a ChatGPT a chi rivolgersi, e cosa può fare il tuo studio perché il suo nome compaia nella risposta."
+    },
+    {
+      "titolo": "«Me lo ha detto il mio amico ChatGPT!!»",
+      "descrizione": "Come rispondere al paziente che arriva con diagnosi e piano di cura già pronti, senza contraddirlo e senza braccio di ferro, trasformando l'obiezione in fiducia."
+    },
+    {
+      "titolo": "Riappropriarsi dell'autorevolezza clinica",
+      "descrizione": "Le parole e i passaggi della prima visita che rimettono al centro la tua esperienza, così il paziente torna ad affidarsi al medico e non all'algoritmo."
+    }
+  ],
+  "motivi": [
+    "Vuoi accogliere con serenità i pazienti che arrivano con la diagnosi dell'intelligenza artificiale",
+    "Vuoi che anche l'intelligenza artificiale consigli il tuo studio",
+    "Vuoi restare il punto di riferimento dei tuoi pazienti, anche nell'era dell'intelligenza artificiale"
+  ]
+}
