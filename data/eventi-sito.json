@@ -92,6 +92,13 @@
       "data": "2026-12-10",
       "ora": "13:00",
       "immagine": "/_assets/img/eventi/acquisto-studio.webp"
+    },
+    {
+      "slug": "paziente-chatgpt",
+      "titolo": "Dottore, dottore, devo fare un impianto… me lo ha detto ChatGPT!",
+      "data": "2026-12-15",
+      "ora": "13:00",
+      "immagine": "/_assets/img/eventi/paziente-chatgpt.webp"
     }
   ]
 }
