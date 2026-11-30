@@ -8,7 +8,7 @@ Indice: 1. Avvio (campi della scheda, valori fissi, UTM, modello HTML, mail agli
 
 ### Campi della scheda
 
-Pagina schede: https://claude.ai/artifact/Mw1vvQAiTEiKDPw2Ct3K5q — database, collezione `webinar`, documento = slug (minuscole, numeri e trattini).
+Pagina schede: https://claude.ai/artifact/8FuPf6Ep9PgpHvVAMcsQLK — database, collezione `webinar`, documento = slug (minuscole, numeri e trattini).
 
 - Landing: `titolo`, `sottotitolo`, `data` (AAAA-MM-GG), `ora` (HH:MM, di solito 13:00), `slug`, `event_name_extended`, `event_id` (`Webinar - AAAA.MM.GG - <Event Name Extended>`), `relatori` [{`nome`, `foto`}], `testo` (paragrafi separati da riga vuota, `**grassetto**` ammesso), `argomenti` [4 x {`titolo`, `descrizione`}], `motivi` [3 stringhe], facoltativi `logo` e `logo_alt`.
 - Gestione: `note`, `stato` (`bozza` | `pronta` | `avviata` | `chiusa`), `aggiornato` (ISO), `approvati` {`landing`, `annunci`, `newsletter`, `whatsapp`}.
@@ -21,7 +21,7 @@ Pagina schede: https://claude.ai/artifact/Mw1vvQAiTEiKDPw2Ct3K5q — database, c
 
 ### Valori fissi
 
-- Pagina schede: https://claude.ai/artifact/Mw1vvQAiTEiKDPw2Ct3K5q — database, collezione `webinar`, documento = slug (campi descritti nella skill prepara-webinar-ideandum e qui sotto in "Campi della scheda"; campi facoltativi `logo` e `logo_alt` = logo mostrato sopra il titolo della landing; `youtube_cover_link` e `youtube_cover_design_id` = copertina YouTube)
+- Pagina schede: https://claude.ai/artifact/8FuPf6Ep9PgpHvVAMcsQLK — database, collezione `webinar`, documento = slug (campi descritti nella skill prepara-webinar-ideandum e qui sotto in "Campi della scheda"; campi facoltativi `logo` e `logo_alt` = logo mostrato sopra il titolo della landing; `youtube_cover_link` e `youtube_cover_design_id` = copertina YouTube)
 - Linee guida contenuti: `docs/linee-guida-contenuti.md` nel repository, in particolare "Impostazione annunci per ogni webinar", "Carosello Prossimi Eventi Gratuiti sul sito", "Parametri UTM degli annunci", "Grafiche (Canva)", "Modelli per le creatività" e "Foto dei relatori"
 - Repository: `ideandum-admin/formazione.ideandum` (branch `main`; il push pubblica in automatico via FTP su formazione.ideandum.com). Per clone e push serve un token GitHub che Luigi fornisce; non scriverlo mai nel repository. Lo stato della pubblicazione si legge dall'API GitHub (`actions/runs`). La pubblicazione FTP carica i file nuovi ma **non cancella** mai quelli sul server.
 - Generatore landing: `python3 scripts/genera_landing.py data/webinar/<slug>.json`
@@ -195,7 +195,7 @@ Per tornare a una versione precedente della landing usa la cronologia git del re
 
 ### Valori fissi
 
-- Pagina schede: https://claude.ai/artifact/Mw1vvQAiTEiKDPw2Ct3K5q — database, collezione `webinar`, documento = slug (campi utili: `event_id`, titolo e sottotitolo della landing, data, ora, relatori, programma, `zoom_meeting_id`, `youtube_cover_design_id`, `youtube_cover_link`).
+- Pagina schede: https://claude.ai/artifact/8FuPf6Ep9PgpHvVAMcsQLK — database, collezione `webinar`, documento = slug (campi utili: `event_id`, titolo e sottotitolo della landing, data, ora, relatori, programma, `zoom_meeting_id`, `youtube_cover_design_id`, `youtube_cover_link`).
 - Linee guida: `docs/linee-guida-contenuti.md`, sezione "8. YouTube (registrazioni)" (titolo, descrizione, tag, foglio WEBINAR YOUTUBE).
 - Repository `ideandum-admin/formazione.ideandum`, branch `main`: il push pubblica via FTP su formazione.ideandum.com e **non cancella** mai file sul server. Generatori: `python3 scripts/genera_piattaforma.py` (`data/piattaforma-video.json`), `python3 scripts/genera_eventi_passati.py` (`data/eventi-passati.json`). Il carosello eventi del sito sposta il webinar negli "Eventi Passati" da solo: non serve toccarlo.
 - Zoom (Zapier, app Zoom, account conference@ideandum.com):
