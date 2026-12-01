@@ -2,6 +2,13 @@
   "_nota": "Eventi della pagina formazione.ideandum.com/eventi-passati/. Il più recente in alto. Dopo una modifica: python3 scripts/genera_eventi_passati.py, poi commit e push. 'slug' facoltativo = cartella della landing spostata in eventi-passati/<slug>/.",
   "eventi": [
     {
+      "data_iso": "2026-12-01",
+      "data": "1 Dicembre 2026",
+      "titolo": "Da padre in figlio: come custodire e far crescere il valore del tuo studio (e la fiducia dei pazienti)",
+      "sottotitolo": "Come preparare pazienti, team e nuova generazione al passaggio, perché lo studio continui a crescere anche dopo",
+      "slug": "passaggio-generazionale"
+    },
+    {
       "data_iso": "2026-11-24",
       "data": "24 Novembre 2026",
       "titolo": "Ogni chiamata ha una risposta, anche quando lo studio è chiuso",
