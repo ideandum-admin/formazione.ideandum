@@ -54,6 +54,7 @@ Pubblico: titolari di studio dentistico e il loro team. Non sono esperti di mark
 - **L'angolo A usa sempre il titolo esatto del webinar** (titolo della landing) come titolo in grafica; B e C restano angolazioni diverse (deciso da Luigi l'11/11/2026).
 - **Testi diversi per gruppo**: Freddo più introduttivo (chi non ci conosce: contesto, chi siamo in mezza riga), Caldo più diretto (chi ci conosce già: data, tema, iscriviti).
 - Totale: 3 annunci nel Freddo + 3 nel Caldo, tutti in bozza.
+- **Pubblicazione** (Greta, 3/12/2026): il gruppo di inserzioni del webinar si pubblica **in pausa**, gli annunci al suo interno **attivi** (non in pausa). Per far partire la campagna basta accendere il gruppo.
 
 ### Struttura della campagna e budget (dal 20/11/2026)
 - Campagna **"Webinar - 2026"** (ID 52607304109722), con budget sui gruppi (non sulla campagna).
