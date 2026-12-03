@@ -9,9 +9,8 @@ Regole: per Armida Parigi, Franco Valerio e Chiara mai la stessa foto del webina
 
 | Webinar | Angolo | Modello | Relatori e foto (pagina archivio / descrizione) |
 |---|---|---|---|
-| 2027.01.12 Posizionamento locale | A | Rosa | Franco Valerio — foto della landing (`Franco_Valerio.jpg`, giacca chiara, braccia incrociate), importata in Canva e scontornata, a colori; non usata la bicromia del modello (già usata il 10/11) |
-| 2027.01.12 Posizionamento locale | B | Chiaro | Luigi di Rubba — foto fornita da Greta (maglietta nera, braccia incrociate), importata in Canva e scontornata; non cercata nella sezione "Luigi Di Rubba" dell'archivio |
-| 2027.01.12 Posizionamento locale | C | Aura | Franco Valerio — stessa foto dell'angolo A (unica disponibile; Franco non ha ancora una sezione nell'archivio) |
+| 2027.01.12 Posizionamento locale | A e B | Chiaro | Luigi di Rubba — foto con portatile, scelta e inserita da Greta in Canva; le stesse grafiche (quadrato + storia) servono per gli angoli A e B (scelta di Greta 3/12). Modello Rosa con Franco eliminato |
+| 2027.01.12 Posizionamento locale | C | Aura | Franco Valerio — foto della landing (`Franco_Valerio.jpg`, giacca chiara, braccia incrociate), importata in Canva e scontornata; Franco non ha ancora una sezione nell'archivio |
 | 2026.12.15 Paziente e ChatGPT | A (unico angolo) | Chiaro | Armida Parigi — archivio p.121 (giacca verde, braccia incrociate a X, espressione scettica), scontornata con remove-background. Chiara Tessarotto non in grafica (un solo angolo) |
 | 2026.12.10 Acquisto studio dentistico | A | Chiaro | Armida Parigi — archivio p.119 (giacca verde, mani a cornice), scontornata con remove-background |
 | 2026.12.10 Acquisto studio dentistico | B | Rosa | Avv. Nicola Sgarallino — foto fornita da Luigi (giacca beige, braccia incrociate), caricata in Canva e scontornata, a colori; non è nell'archivio |
