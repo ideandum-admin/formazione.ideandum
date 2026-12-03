@@ -135,6 +135,14 @@ window.IDEANDUM_PROSSIMI_WEBINAR = [
     "immagine": "https://formazione.ideandum.com/_assets/img/eventi/paziente-chatgpt.webp",
     "link": "https://formazione.ideandum.com/paziente-chatgpt/?utm_source=sito-ideandum&utm_medium=sito&utm_campaign=carosello&utm_content=carosello-prossimi-eventi",
     "link_passato": "https://formazione.ideandum.com/piattaforma/?utm_source=sito-ideandum&utm_medium=sito&utm_campaign=carosello&utm_content=carosello-eventi-passati"
+  },
+  {
+    "titolo": "Perché i pazienti scelgono lo studio vicino al tuo (anche se costa di più): posizionamento locale",
+    "data": "2027-01-12",
+    "ora": "13:00",
+    "immagine": "https://formazione.ideandum.com/_assets/img/eventi/posizionamento-locale.webp",
+    "link": "https://formazione.ideandum.com/posizionamento-locale/?utm_source=sito-ideandum&utm_medium=sito&utm_campaign=carosello&utm_content=carosello-prossimi-eventi",
+    "link_passato": "https://formazione.ideandum.com/piattaforma/?utm_source=sito-ideandum&utm_medium=sito&utm_campaign=carosello&utm_content=carosello-eventi-passati"
   }
 ];
 if (window.IDEANDUM_PROSSIMI_WEBINAR_PRONTO) window.IDEANDUM_PROSSIMI_WEBINAR_PRONTO();
