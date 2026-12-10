@@ -2,6 +2,13 @@
   "_nota": "Eventi della pagina formazione.ideandum.com/eventi-passati/. Il più recente in alto. Dopo una modifica: python3 scripts/genera_eventi_passati.py, poi commit e push. 'slug' facoltativo = cartella della landing spostata in eventi-passati/<slug>/.",
   "eventi": [
     {
+      "data_iso": "2026-12-10",
+      "data": "10 Dicembre 2026",
+      "titolo": "Vuoi acquistare uno studio dentistico? Gli errori da evitare, passo dopo passo.",
+      "sottotitolo": "Segui un caso concreto e scopri gli errori più frequenti in ogni fase dell’acquisto.",
+      "slug": "acquisto-studio"
+    },
+    {
       "data_iso": "2026-12-01",
       "data": "1 Dicembre 2026",
       "titolo": "Da padre in figlio: come custodire e far crescere il valore del tuo studio (e la fiducia dei pazienti)",
