@@ -143,6 +143,14 @@ window.IDEANDUM_PROSSIMI_WEBINAR = [
     "immagine": "https://formazione.ideandum.com/_assets/img/eventi/posizionamento-locale.webp",
     "link": "https://formazione.ideandum.com/posizionamento-locale/?utm_source=sito-ideandum&utm_medium=sito&utm_campaign=carosello&utm_content=carosello-prossimi-eventi",
     "link_passato": "https://formazione.ideandum.com/piattaforma/?utm_source=sito-ideandum&utm_medium=sito&utm_campaign=carosello&utm_content=carosello-eventi-passati"
+  },
+  {
+    "titolo": "Preventivi fermi nel cassetto: come aumentare il tasso di accettazione senza fare sconti",
+    "data": "2027-01-26",
+    "ora": "13:00",
+    "immagine": "https://formazione.ideandum.com/_assets/img/eventi/preventivi-nel-cassetto.webp",
+    "link": "https://formazione.ideandum.com/preventivi-nel-cassetto/?utm_source=sito-ideandum&utm_medium=sito&utm_campaign=carosello&utm_content=carosello-prossimi-eventi",
+    "link_passato": "https://formazione.ideandum.com/piattaforma/?utm_source=sito-ideandum&utm_medium=sito&utm_campaign=carosello&utm_content=carosello-eventi-passati"
   }
 ];
 if (window.IDEANDUM_PROSSIMI_WEBINAR_PRONTO) window.IDEANDUM_PROSSIMI_WEBINAR_PRONTO();
