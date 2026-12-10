@@ -9,6 +9,8 @@ Regole: per Armida Parigi, Franco Valerio e Chiara mai la stessa foto del webina
 
 | Webinar | Angolo | Modello | Relatori e foto (pagina archivio / descrizione) |
 |---|---|---|---|
+| 2027.01.26 Preventivi nel cassetto | A | Rosa | Chiara Tessarotto — stessa foto scontornata del 1/12 (giacca blu, mediaId MAHantx7rpM ripreso dal design ADS del Passaggio generazionale), a colori; quadrata in basso a sinistra |
+| 2027.01.26 Preventivi nel cassetto | B | Chiaro | Armida Parigi — foto già nel modello Chiaro (giacca gialla, braccia incrociate, MAGPJug2Jqg); non usata nei webinar recenti |
 | 2027.01.12 Posizionamento locale | A e B | Chiaro | Luigi di Rubba — foto con portatile, scelta e inserita da Greta in Canva; le stesse grafiche (quadrato + storia) servono per gli angoli A e B (scelta di Greta 3/12). Modello Rosa con Franco eliminato |
 | 2027.01.12 Posizionamento locale | C | Aura | Franco Valerio — foto della landing (`Franco_Valerio.jpg`, giacca chiara, braccia incrociate), importata in Canva e scontornata; Franco non ha ancora una sezione nell'archivio |
 | 2026.12.15 Paziente e ChatGPT | A (unico angolo) | Chiaro | Armida Parigi — archivio p.121 (giacca verde, braccia incrociate a X, espressione scettica), scontornata con remove-background. Chiara Tessarotto non in grafica (un solo angolo) |
