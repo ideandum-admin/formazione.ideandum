@@ -1,0 +1,39 @@
+{
+  "slug": "budget-marketing",
+  "event_id": "Webinar - 2027.02.02 - Budget marketing",
+  "event_name_extended": "Budget marketing",
+  "titolo": "Vuoi fatturare +200.000€ con 3.000€ di marketing? Ma chi sei… Mandrake?",
+  "sottotitolo": "La matematica non mente: smettila di inseguire ritorni impossibili e scopri le metriche realistiche per pianificare la crescita del tuo studio dentistico",
+  "data": "2027-02-02",
+  "ora": "13:00",
+  "relatori": [
+    {
+      "foto": "/_assets/img/Armida-Parigi.webp",
+      "nome": "Armida Parigi"
+    },
+    {
+      "foto": "/_assets/img/fabio-fusai.webp",
+      "nome": "Fabio Fusai"
+    }
+  ],
+  "testo": "Pensare di incassare 200.000 euro in più spendendone solo 3.000 in pubblicità non è una strategia: **è un’illusione che fa perdere tempo e soldi**.\n\nPer attirare pazienti alto-spendenti servono **un investimento proporzionato, un listino congruo e un tasso di accettazione dei preventivi superiore al 60%**.\n\nIn questo webinar ti mostriamo come definire **un budget marketing bilanciato**, calcolato sui tuoi veri obiettivi di crescita e sul costo reale di acquisizione di ogni nuovo paziente.",
+  "argomenti": [
+    {
+      "titolo": "Quanto costa davvero acquisire un paziente che investe nella salute dei suoi denti?",
+      "descrizione": "Basta credere alla pubblicità a basso costo: i calcoli reali tra contatti ricevuti, prime visite che si presentano e preventivi accettati, per capire quanto devi investire sul serio per ogni nuova persona in poltrona."
+    },
+    {
+      "titolo": "Dalla favola alla realtà: come fissare obiettivi di crescita veri e raggiungibili",
+      "descrizione": "Come capire se il tuo studio può davvero crescere di 50k, 100k o 200k partendo dalla capienza delle tue poltrone, dal tempo a disposizione e dalla forza del tuo team, senza fare il passo più lungo della gamba."
+    },
+    {
+      "titolo": "Il piano pratico: quanto investire e come controllare i risultati mese per mese",
+      "descrizione": "Il piano di investimento per il nuovo anno: come stabilire la cifra da mettere sul piatto e quali numeri controllare ogni mese per essere certo che ogni euro speso ti stia tornando indietro moltiplicato."
+    }
+  ],
+  "motivi": [
+    "Vuoi far crescere lo studio con obiettivi chiari e alla tua portata",
+    "Vuoi decidere quanto investire in marketing nel 2027 con i numeri, non a occhio",
+    "Vuoi vedere ogni mese se quello che investi ti torna indietro"
+  ]
+}
