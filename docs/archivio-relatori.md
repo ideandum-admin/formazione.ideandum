@@ -9,6 +9,8 @@ Regole: per Armida Parigi, Franco Valerio e Chiara mai la stessa foto del webina
 
 | Webinar | Angolo | Modello | Relatori e foto (pagina archivio / descrizione) |
 |---|---|---|---|
+| 2027.02.02 Budget marketing | A | Chiaro | Fabio Fusai — archivio p.184 (giacca blu, maglia nera, braccia incrociate, sorriso), già scontornata; asset Canva MAHdtepCO6A. Sezione FABIO FUSAI dell'archivio dalla p.174. Stessa foto (ritagliata) per la landing: `/_assets/img/fabio-fusai.webp` |
+| 2027.02.02 Budget marketing | B | Aura | Armida Parigi — archivio p.166 (giacca blu elettrico, braccia incrociate), già scontornata; asset Canva MAHdtbGACU8. Solo 2 angoli (A e B), scelta di Greta 14/12 |
 | 2027.01.26 Preventivi nel cassetto | A | Rosa | Chiara Tessarotto — stessa foto scontornata del 1/12 (giacca blu, mediaId MAHantx7rpM ripreso dal design ADS del Passaggio generazionale), a colori; quadrata in basso a sinistra |
 | 2027.01.26 Preventivi nel cassetto | B | Chiaro | Armida Parigi — foto già nel modello Chiaro (giacca gialla, braccia incrociate, MAGPJug2Jqg); non usata nei webinar recenti |
 | 2027.01.12 Posizionamento locale | A e B | Chiaro | Luigi di Rubba — foto con portatile, scelta e inserita da Greta in Canva; le stesse grafiche (quadrato + storia) servono per gli angoli A e B (scelta di Greta 3/12). Modello Rosa con Franco eliminato |
