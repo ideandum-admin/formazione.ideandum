@@ -2,6 +2,13 @@
   "_nota": "Eventi della pagina formazione.ideandum.com/eventi-passati/. Il più recente in alto. Dopo una modifica: python3 scripts/genera_eventi_passati.py, poi commit e push. 'slug' facoltativo = cartella della landing spostata in eventi-passati/<slug>/.",
   "eventi": [
     {
+      "data_iso": "2026-12-15",
+      "data": "15 Dicembre 2026",
+      "titolo": "Dottore, dottore, devo fare un impianto… me lo ha detto ChatGPT!",
+      "sottotitolo": "Il paziente arriva in prima visita con la diagnosi dell'intelligenza artificiale: come accoglierlo senza braccio di ferro e restare il suo punto di riferimento",
+      "slug": "paziente-chatgpt"
+    },
+    {
       "data_iso": "2026-12-10",
       "data": "10 Dicembre 2026",
       "titolo": "Vuoi acquistare uno studio dentistico? Gli errori da evitare, passo dopo passo.",
