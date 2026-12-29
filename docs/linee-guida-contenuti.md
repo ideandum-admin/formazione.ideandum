@@ -40,6 +40,7 @@ Pubblico: titolari di studio dentistico e il loro team. Non sono esperti di mark
 - Titoli lunghi e parlati vanno bene ("Se i pazienti dal web ti chiedono solo 'Quanto costa?'…"); sottotitolo che spiega cosa si porta a casa.
 - Contestualizzare il tema nel periodo dell'anno quando ha senso (es. settembre = ripartenza, preventivi rimandati).
 - "Non puoi perderla se": frasi brevi, in positivo.
+- **Campo "Ruolo" del modulo**: tra le opzioni deve esserci sempre **"Clinic Manager"** (Greta, 29/12/2026), subito dopo "Odontoiatra Titolare di Studio". È nel modello `_template/index.html`, quindi entra da solo in ogni nuova landing generata: non toglierlo e, se una landing viene fatta a mano o da un altro modello, aggiungilo.
 - Aspetti tecnici: vedi README del repository (GTM e Pixel inline, webhook unico, `event_id`, `consenso_newsletter`, redirect a /grazie-webinar/).
 
 ## 4. Annunci Meta
