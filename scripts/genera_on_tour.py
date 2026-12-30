@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Genera la landing di una tappa di "Ideandum on Tour" (serate dal vivo).
+Genera la landing di una tappa di "Ideandum on Tour" (incontri dal vivo).
 
 Uso:
     python3 scripts/genera_on_tour.py data/on-tour/<tappa>.json
@@ -23,7 +23,7 @@ from genera_landing import MESI, ROOT, WEBHOOK_UNICO, motivi, paragrafi, relator
 GIORNI = ["Lunedì", "Martedì", "Mercoledì", "Giovedì", "Venerdì", "Sabato", "Domenica"]
 CHIUSO = """      <div class="f-closed">
         <p><b>Le prenotazioni aprono a breve.</b></p>
-        <p>Stiamo definendo gli ultimi dettagli della serata. Per informazioni puoi chiamarci al numero verde.</p>
+        <p>Stiamo definendo gli ultimi dettagli dell'incontro. Per informazioni puoi chiamarci al numero verde.</p>
         <a class="btn-submit" href="tel:800684485"><i class="fas fa-phone-alt"></i> 800 684485</a>
       </div>
 """
@@ -47,7 +47,7 @@ def genera(p: Path) -> Path:
         quando_card = f"{GIORNI[g.weekday()]} {g.day} {MESI[g.month - 1].lower()} {g.year}"
         if d.get("ora"):
             quando += f' ore {d["ora"]}'
-            quando_card += f', ore {d["ora"]}'
+            quando_card += (f', dalle {d["ora"]} alle {d["ora_fine"]}' if d.get("ora_fine") else f', ore {d["ora"]}')
         else:
             quando_card += ', orario in arrivo'
     dove = d.get("sede") or f'{d["citta"]}, sede in arrivo'
