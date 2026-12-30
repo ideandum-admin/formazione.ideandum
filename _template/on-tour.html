@@ -250,6 +250,15 @@ img { display: block; max-width: 100%; }
   .sbar { padding:10px 20px; }
 }
 /* ── ON TOUR ── */
+.hero { background-color:#fff; background-image:url('/_assets/img/aura-on-tour.webp'); background-size:1200px auto; background-position:calc(50% + 330px) -130px; overflow:clip; }
+.hero::before { display:none; }
+.hero-title { text-wrap:balance; }
+.bolle { overflow:visible; position:absolute; top:0; left:calc(50% + 130px); width:450px; height:560px; }
+.form-card { background:rgba(255,255,255,.94); }
+.body-text { background:#f2f2f2; }
+.tour-incontro { font-family:var(--font-inter); font-size:28px; font-weight:400; line-height:1.2; color:#000; margin:18px 0 10px; padding-top:18px; border-top:2px solid var(--pink); text-wrap:balance; }
+.tour-incontro b { font-weight:700; }
+.tour-incontro + .hero-subtitle { font-size:19px; line-height:1.4; }
 .hero-title { font-size:60px; font-weight:300; }
 .hero-title b { font-weight:700; }
 .tour-name { font-family:var(--font-inter); font-size:18px; font-weight:600; color:#000; margin-bottom:10px; }
@@ -289,6 +298,7 @@ a:focus-visible, button:focus-visible { outline:3px solid var(--pink); outline-o
 .sbar a.sbar-btn { white-space:nowrap; }
 @media(max-width:1024px) { .ordine-inner { grid-template-columns:1fr; gap:36px; } .rel-grid { grid-template-columns:1fr; } .form-card { position:static; } .caos { max-width:520px; } }
 @media(max-width:767px) {
+  .hero { background-image:linear-gradient(rgba(255,255,255,.62),rgba(255,255,255,.62)),url('/_assets/img/aura-on-tour.webp'); background-size:auto,760px auto; background-position:0 0,calc(50% + 190px) -90px; } .bolle { left:auto; right:-190px; width:330px; height:410px; opacity:.55; } .tour-incontro { font-size:23px; }
   .hero-inner { padding:28px 20px 40px; } .hero-title { font-size:38px; }
   .event-badge { border-radius:20px; gap:14px; } .badge-date { font-size:16px; }
   .s-ordine,.s-relatori,.s-nope,.s-about { padding:48px 20px; } .sec-title,.nope-title { font-size:28px; }
@@ -344,6 +354,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
 <!-- HERO -->
 <section class="hero">
+    <svg class="bolle" aria-hidden="true" viewBox="0 0 450 560"><circle cx="275" cy="202" r="18" fill="none" stroke="#C99A2E" stroke-width="1.75"/><circle cx="365" cy="177" r="22" fill="none" stroke="#C99A2E" stroke-width="1.75"/><circle cx="286" cy="81" r="18" fill="none" stroke="#C99A2E" stroke-width="1.75"/><circle cx="172" cy="107" r="34" fill="none" stroke="#C99A2E" stroke-width="1.75"/><circle cx="243" cy="317" r="18" fill="none" stroke="#C99A2E" stroke-width="1.75"/><circle cx="320" cy="414" r="22" fill="none" stroke="#C99A2E" stroke-width="1.75"/><circle cx="332" cy="549" r="34" fill="none" stroke="#C99A2E" stroke-width="1.75"/><circle cx="72" cy="560" r="18" fill="none" stroke="#C99A2E" stroke-width="1.75"/><circle cx="106" cy="504" r="4" fill="none" stroke="#C99A2E" stroke-width="1.75"/><circle cx="378" cy="473" r="4" fill="none" stroke="#C99A2E" stroke-width="1.75"/><circle cx="241" cy="247" r="4" fill="none" stroke="#C99A2E" stroke-width="1.75"/><circle cx="94" cy="26" r="4" fill="#E6C15F"/><circle cx="416" cy="87" r="5" fill="none" stroke="#C99A2E" stroke-width="1.75"/><circle cx="29" cy="410" r="4" fill="none" stroke="#C99A2E" stroke-width="1.75"/><circle cx="128" cy="453" r="13" fill="none" stroke="#C99A2E" stroke-width="1.75"/><circle cx="267" cy="560" r="10" fill="#E6C15F"/><circle cx="356" cy="373" r="5" fill="none" stroke="#C99A2E" stroke-width="1.75"/><circle cx="96" cy="378" r="4" fill="none" stroke="#C99A2E" stroke-width="1.75"/><circle cx="43" cy="21" r="3" fill="none" stroke="#C99A2E" stroke-width="1.75"/><circle cx="409" cy="440" r="6" fill="#E6C15F"/><circle cx="27" cy="168" r="5" fill="none" stroke="#C99A2E" stroke-width="1.75"/><circle cx="39" cy="517" r="4" fill="none" stroke="#C99A2E" stroke-width="1.75"/><circle cx="69" cy="492" r="13" fill="none" stroke="#C99A2E" stroke-width="1.75"/><circle cx="386" cy="490" r="6" fill="#E6C15F"/><circle cx="64" cy="197" r="13" fill="none" stroke="#C99A2E" stroke-width="1.75"/><circle cx="171" cy="470" r="6" fill="none" stroke="#C99A2E" stroke-width="1.75"/><circle cx="408" cy="545" r="5" fill="none" stroke="#C99A2E" stroke-width="1.75"/><circle cx="230" cy="438" r="4" fill="#E6C15F"/><circle cx="58" cy="242" r="5" fill="none" stroke="#C99A2E" stroke-width="1.75"/><circle cx="316" cy="464" r="6" fill="none" stroke="#C99A2E" stroke-width="1.75"/><circle cx="239" cy="415" r="4" fill="none" stroke="#C99A2E" stroke-width="1.75"/><circle cx="207" cy="407" r="3" fill="#E6C15F"/><circle cx="421" cy="274" r="13" fill="none" stroke="#C99A2E" stroke-width="1.75"/><circle cx="222" cy="130" r="4" fill="none" stroke="#C99A2E" stroke-width="1.75"/></svg>
   <div class="hero-inner">
 
     <!-- COLONNA SINISTRA -->
@@ -356,6 +367,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
       <p class="tour-name">Ideandum on Tour</p>
       <h1 class="hero-title">{{TITOLO}}</h1>
+      {{NOME_INCONTRO}}
       <p class="hero-subtitle">{{SOTTOTITOLO}}</p>
 
       <div class="speakers-row">
@@ -371,7 +383,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <!-- FORM -->
     <div class="form-card" id="form">
       <div class="form-title">Prenota il tuo posto</div>
-      <div class="form-subtitle">Ingresso gratuito, posti limitati</div>
+      <div class="form-subtitle">{{POSTI}}</div>
       <ul class="card-info">
         <li><i class="far fa-calendar"></i><span>{{QUANDO_CARD}}</span></li>
         <li><i class="fas fa-map-marker-alt"></i><span>{{DOVE}}</span></li>
@@ -463,7 +475,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   </div>
 </section>
 
-<!-- FACCIAMO ORDINE -->
+<!-- ARGOMENTI -->
 <section class="s-ordine">
   <div class="ordine-inner">
     <div class="caos" aria-hidden="true">
@@ -639,7 +651,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <div class="sbar">
   <div class="sbar-left">
     <div>
-      <div class="sbar-webinar">Marketing odontoiatrico: facciamo ordine</div>
+      <div class="sbar-webinar">{{TITOLO_BARRA}}</div>
       <div class="sbar-date">{{QUANDO}} · {{CITTA}}</div>
     </div>
   </div>

@@ -9,10 +9,12 @@
   "ora_fine": "12:00 circa",
   "sede": "Cantina Le Marchesine, Via Vallosa 39/A, Passirano (Brescia)",
   "webhook_url": "",
-  "titolo_pagina": "Marketing odontoiatrico: facciamo ordine, in Franciacorta",
-  "meta_description": "Una mattina dal vivo per dentisti, in cantina in Franciacorta: cosa serve davvero al tuo studio e da dove cominciare. A seguire, degustazione. Ingresso gratuito su prenotazione.",
-  "titolo": "**Marketing odontoiatrico:** facciamo ordine",
-  "sottotitolo": "Una mattina dal vivo per capire cosa serve davvero al tuo studio, da dove cominciare e cosa sistemare se hai già iniziato.",
+  "titolo_pagina": "Marketing per lo Studio Dentistico: da dove cominciare? In Franciacorta",
+  "meta_description": "Una mattina di marketing odontoiatrico in cantina, in Franciacorta, per trenta ospiti: quali strade ha il tuo studio e da dove cominciare. A seguire, degustazione. Ingresso gratuito su prenotazione.",
+  "titolo": "Ci sono cose che è bello **aprire insieme.**",
+  "nome_incontro": "Marketing per lo Studio Dentistico: **da dove cominciare?**",
+  "sottotitolo": "Una mattina di marketing odontoiatrico in Franciacorta, per trenta ospiti.",
+  "posti": "Ingresso gratuito, trenta posti",
   "relatori": [
     {
       "nome": "Armida Parigi",
@@ -28,18 +30,33 @@
     }
   ],
   "testo": [
-    "**Vuoi far conoscere il tuo studio a nuovi pazienti. Da dove si comincia?**",
-    "Il marketing può aiutarti, ma orientarsi non è semplice: le proposte sono tante e capire quali servano davvero al tuo studio lo è ancora meno.",
-    "Ideandum si occupa esclusivamente di marketing odontoiatrico dal 2013 e ha affiancato oltre 1.500 studi dentistici in tutta Italia. **Mettiamo questa esperienza a tua disposizione, in una mattina dal vivo in Franciacorta, per fare ordine insieme.**",
-    "A seguire, una piccola degustazione di vini della Franciacorta in cantina. I posti sono limitati."
+    "**Una mattina per parlare del tuo studio, con calma**",
+    "Far conoscere il proprio studio a nuovi pazienti è possibile, ma orientarsi tra tante proposte non è semplice. Per questo abbiamo pensato a una mattina diversa: un gruppo ristretto, una cantina della Franciacorta e il tempo di parlarne davvero.",
+    "Con Armida Parigi e Franco Valerio vedremo quali strade offre oggi il marketing odontoiatrico, quando hanno senso e da dove conviene cominciare. Poi continueremo a parlarne con un calice in mano."
   ],
-  "titolo_argomenti": "Tante possibilità, una soluzione giusta per il tuo studio",
-  "intro_argomenti": "Una mattina per orientarsi tra tutto quello che si può fare e individuare ciò che serve a te. Insieme vedremo:",
+  "titolo_argomenti": "Le conversazioni che apriremo",
+  "intro_argomenti": "Cinque temi che toccano da vicino ogni studio dentistico, da affrontare insieme e con esempi concreti.",
   "argomenti": [
-    {"titolo": "Le strade possibili", "descrizione": "Sito, social, Google, campagne, intelligenza artificiale: a cosa servono e quando hanno senso."},
-    {"titolo": "La soluzione giusta per te", "descrizione": "Come riconoscerla in base al tuo studio, ai tuoi obiettivi e al punto da cui parti."},
-    {"titolo": "Le attività già avviate", "descrizione": "Come valutarle, correggerle e farle rendere al meglio."},
-    {"titolo": "Le storie di chi ce l'ha fatta", "descrizione": "Studi dentistici del territorio che hanno trovato la loro strada e sono cresciuti, raccontati da chi li ha affiancati."}
+    {
+      "titolo": "Farti conoscere",
+      "descrizione": "Come arrivare a chi cerca un dentista e ancora non sa di te."
+    },
+    {
+      "titolo": "Capire che cosa funziona",
+      "descrizione": "Che cosa ti ha portato davvero il marketing fatto finora, e come farlo rendere di più."
+    },
+    {
+      "titolo": "Farti scegliere",
+      "descrizione": "Per il tuo valore, e non solo per il prezzo."
+    },
+    {
+      "titolo": "Valutare le proposte",
+      "descrizione": "Quali meritano la tua attenzione, e quali possono aspettare."
+    },
+    {
+      "titolo": "Ripartire",
+      "descrizione": "Da dove cominciare quando lo studio va bene, ma non cresce più."
+    }
   ],
   "motivi": [
     "Vuoi cominciare a fare marketing per il tuo studio e scegliere bene il primo passo",
