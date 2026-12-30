@@ -1,14 +1,15 @@
 {
-  "slug": "ideandum-on-tour-bergamo",
-  "citta": "Bergamo",
+  "slug": "ideandum-on-tour-franciacorta",
+  "citta": "Franciacorta",
+  "luogo": "in Franciacorta",
   "event_id": "",
   "periodo": "Febbraio 2027",
-  "data": "",
+  "data": "2027-02-20",
   "ora": "",
-  "sede": "",
+  "sede": "Cantina Le Marchesine, Via Vallosa 39/A, Passirano (Brescia)",
   "webhook_url": "",
-  "titolo_pagina": "Marketing odontoiatrico: facciamo ordine, a Bergamo",
-  "meta_description": "Una serata dal vivo a Bergamo per dentisti: cosa serve davvero al tuo studio, da dove cominciare e cosa sistemare. Ingresso gratuito su prenotazione.",
+  "titolo_pagina": "Marketing odontoiatrico: facciamo ordine, in Franciacorta",
+  "meta_description": "Una serata dal vivo in Franciacorta per dentisti: cosa serve davvero al tuo studio, da dove cominciare e cosa sistemare. Ingresso gratuito su prenotazione.",
   "titolo": "**Marketing odontoiatrico:** facciamo ordine",
   "sottotitolo": "Una serata dal vivo per capire cosa serve davvero al tuo studio, da dove cominciare e cosa sistemare se hai già iniziato.",
   "relatori": [
@@ -28,7 +29,7 @@
   "testo": [
     "**Vuoi far conoscere il tuo studio a nuovi pazienti. Da dove si comincia?**",
     "Il marketing può aiutarti, ma orientarsi non è semplice: le proposte sono tante e capire quali servano davvero al tuo studio lo è ancora meno.",
-    "Ideandum si occupa esclusivamente di marketing odontoiatrico dal 2013 e ha affiancato oltre 1.500 studi dentistici in tutta Italia. **Mettiamo questa esperienza a tua disposizione, in una serata dal vivo a Bergamo, per fare ordine insieme.**"
+    "Ideandum si occupa esclusivamente di marketing odontoiatrico dal 2013 e ha affiancato oltre 1.500 studi dentistici in tutta Italia. **Mettiamo questa esperienza a tua disposizione, in una serata dal vivo in Franciacorta, per fare ordine insieme.**"
   ],
   "titolo_argomenti": "Tante possibilità, una soluzione giusta per il tuo studio",
   "intro_argomenti": "Una serata per orientarsi tra tutto quello che si può fare e individuare ciò che serve a te. Insieme vedremo:",

@@ -48,6 +48,8 @@ def genera(p: Path) -> Path:
         if d.get("ora"):
             quando += f' ore {d["ora"]}'
             quando_card += f', ore {d["ora"]}'
+        else:
+            quando_card += ', orario in arrivo'
     dove = d.get("sede") or f'{d["citta"]}, sede in arrivo'
 
     schede = "\n".join(
@@ -60,7 +62,7 @@ def genera(p: Path) -> Path:
     valori = {
         "ROBOTS": "" if aperte else '<meta name="robots" content="noindex">',
         "TITOLO_PAGINA": e(d["titolo_pagina"]), "META_DESCRIPTION": e(d["meta_description"]),
-        "CITTA": e(d["citta"]), "QUANDO": e(quando), "QUANDO_CARD": e(quando_card), "DOVE": e(dove),
+        "CITTA": e(d["citta"]), "LUOGO": e(d.get("luogo") or "a " + d["citta"]), "QUANDO": e(quando), "QUANDO_CARD": e(quando_card), "DOVE": e(dove),
         "TITOLO": testo(d["titolo"]), "SOTTOTITOLO": testo(d["sottotitolo"]),
         "RELATORI": relatori(d["relatori"]), "RELATORI_SCHEDE": schede, "TESTO": paragrafi(d["testo"]),
         "TITOLO_ARGOMENTI": testo(d["titolo_argomenti"]), "INTRO_ARGOMENTI": testo(d["intro_argomenti"]),
