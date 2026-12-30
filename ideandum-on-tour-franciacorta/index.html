@@ -28,9 +28,9 @@ src="https://www.facebook.com/tr?id=774485682652320&ev=PageView&noscript=1"
 /></noscript>
 <!-- End Meta Pixel Code -->
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Marketing per lo Studio Dentistico: da dove cominciare? In Franciacorta – Ideandum</title>
+<title>Marketing per lo Studio Dentistico: da dove cominciare? – Ideandum</title>
 <meta name="robots" content="noindex">
-<meta name="description" content="Una mattina di marketing odontoiatrico in cantina, in Franciacorta, per trenta ospiti: quali strade ha il tuo studio e da dove cominciare. A seguire, degustazione. Ingresso gratuito su prenotazione.">
+<meta name="description" content="Una mattina dal vivo in cantina, in Franciacorta, per capire cosa serve davvero al tuo studio dentistico e da dove cominciare. Trenta posti, ingresso gratuito su prenotazione.">
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Epilogue:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
 <style>
@@ -250,64 +250,102 @@ img { display: block; max-width: 100%; }
   .sbar { padding:10px 20px; }
 }
 /* ── ON TOUR ── */
-.hero { background-color:#fff; background-image:url('/_assets/img/aura-on-tour.webp'); background-size:1200px auto; background-position:calc(50% + 330px) -130px; overflow:clip; }
+:root { --ink:#1E1F21; --oro:#E6C98A; --rosa:#D4104F; --grigio:#F2F2F2; }
+html { scroll-behavior:smooth; scroll-padding-top:90px; }
+body { font-family:var(--font-inter); color:var(--ink); }
+.wrap { position:relative; z-index:1; max-width:1140px; margin:0 auto; }
+.due { display:grid; grid-template-columns:5fr 7fr; gap:72px; align-items:start; }
+.sec-title { font-size:42px; font-weight:300; line-height:1.12; letter-spacing:-.03em; color:inherit; text-wrap:balance; }
+.sec-title b { font-weight:800; }
+.bolle { position:absolute; overflow:visible; pointer-events:none; }
+
+.hero { background-color:#fff; background-image:url('/_assets/img/aura-on-tour.webp'); background-repeat:no-repeat; background-size:1300px auto; background-position:calc(50% + 330px) -120px; overflow:clip; }
 .hero::before { display:none; }
-.hero-title { text-wrap:balance; }
-.bolle { overflow:visible; position:absolute; top:0; left:calc(50% + 130px); width:450px; height:560px; }
-.form-card { background:rgba(255,255,255,.94); }
-.body-text { background:#f2f2f2; }
-.tour-incontro { font-family:var(--font-inter); font-size:28px; font-weight:400; line-height:1.2; color:#000; margin:18px 0 10px; padding-top:18px; border-top:2px solid var(--pink); text-wrap:balance; }
-.tour-incontro b { font-weight:700; }
-.tour-incontro + .hero-subtitle { font-size:19px; line-height:1.4; }
-.hero-title { font-size:60px; font-weight:300; }
-.hero-title b { font-weight:700; }
-.tour-name { font-family:var(--font-inter); font-size:18px; font-weight:600; color:#000; margin-bottom:10px; }
-.hero .speakers-row { margin-top:4px; }
-.form-title { font-size:34px; }
-.f-closed { font-family:var(--font-inter); font-size:16px; line-height:1.55; color:#000; }
+.b-hero { top:20px; left:calc(50% + 150px); width:450px; height:640px; }
+.hero-inner { max-width:1220px; padding:72px 40px 88px; grid-template-columns:minmax(0,1fr) 390px; gap:64px; }
+.tour-name { font-size:17px; font-weight:600; color:var(--rosa); margin-bottom:22px; }
+.hero-title { font-size:66px; font-weight:300; line-height:1.03; letter-spacing:-.04em; color:var(--ink); margin-bottom:26px; text-wrap:balance; }
+.hero-title b { display:block; font-weight:800; }
+.hero-subtitle { font-size:20px; line-height:1.5; max-width:34em; margin-bottom:40px; color:var(--ink); }
+.fatti { border-top:1px solid var(--ink); max-width:600px; }
+.fatti div { display:grid; grid-template-columns:110px 1fr; gap:16px; padding:14px 0; border-bottom:1px solid rgba(30,31,33,.18); font-size:16px; line-height:1.45; }
+.fatti dt { font-weight:700; }
+
+.form-card { background:#fff; border:0; border-radius:4px; padding:36px 32px 38px; box-shadow:0 30px 70px rgba(20,24,50,.22); position:relative; top:auto; }
+.form-title { font-size:32px; font-weight:800; letter-spacing:-.03em; color:var(--ink); }
+.form-subtitle { font-size:16px; margin:6px 0 14px; color:var(--ink); }
+.card-info { list-style:none; margin:4px 0 20px; font-size:15px; line-height:1.45; }
+.card-info li { display:flex; gap:12px; padding:11px 0; border-top:1px solid rgba(30,31,33,.15); }
+.card-info i { width:18px; text-align:center; margin-top:3px; color:var(--rosa); flex-shrink:0; }
+.f-group input, .f-group select { border-color:rgba(30,31,33,.4); padding:12px; font-size:15px; }
+.btn-submit { background:var(--rosa); border-color:var(--rosa); }
+.btn-submit:hover:not(:disabled) { background:var(--ink); border-color:var(--ink); }
+.f-closed { font-size:16px; line-height:1.55; }
 .f-closed p+p { margin-top:12px; }
-.f-closed .btn-submit { margin-top:20px; }
-.card-info { list-style:none; margin:4px 0 18px; font-family:var(--font-inter); font-size:15px; line-height:1.45; color:#000; }
-.card-info li { display:flex; gap:12px; padding:9px 0; border-bottom:1px solid rgba(0,0,0,.15); }
-.card-info i { width:18px; text-align:center; margin-top:3px; color:var(--pink); flex-shrink:0; }
-.s-ordine { background:#fff; padding:72px 40px; }
-.ordine-inner { max-width:1140px; margin:0 auto; display:grid; grid-template-columns:5fr 7fr; gap:64px; align-items:center; }
-.caos { position:relative; height:430px; }
-.caos span { position:absolute; font-family:var(--font-inter); font-weight:600; color:#000; background:#ececec; border-radius:4px; padding:10px 16px; white-space:nowrap; }
-.caos span.p { background:var(--pink); color:#fff; }
-.caos span.n { background:#000; color:#fff; }
-.sec-title { font-family:var(--font-inter); font-size:37px; font-weight:600; line-height:1.15; color:#000; margin-bottom:14px; text-wrap:balance; }
-.sec-lead { font-family:var(--font-inter); font-size:18px; line-height:1.5; color:#000; margin-bottom:22px; max-width:60ch; }
-.punti { list-style:none; }
-.punti li { border-top:1px solid #cfcfcf; padding:18px 0; }
-.punti h3 { font-family:var(--font-inter); font-size:19px; font-weight:600; color:#000; margin-bottom:4px; }
-.punti p { font-family:var(--font-inter); font-size:16px; line-height:1.5; color:#302F2F; }
-.s-relatori { background:#f5f5f5; padding:72px 40px; }
-.rel-inner { max-width:1140px; margin:0 auto; }
-.rel-grid { display:grid; grid-template-columns:1fr 1fr; gap:32px; margin-top:12px; }
-.rel { display:grid; grid-template-columns:190px 1fr; background:#fff; border-radius:4px; overflow:hidden; }
-.rel img { width:190px; height:100%; min-height:240px; object-fit:cover; background:#fff; }
-.rel div { padding:26px 24px; font-family:var(--font-inter); color:#000; }
-.rel h3 { font-size:22px; font-weight:600; }
-.rel .ruolo { font-size:15px; font-weight:600; color:#C21C69; margin:4px 0 12px; line-height:1.35; }
-.rel p { font-size:15px; line-height:1.55; }
-.s-nope { background-image:linear-gradient(rgba(255,255,255,.72),rgba(255,255,255,.72)),url('/_assets/img/bg-aura.webp'); background-position:center; background-size:cover; padding:64px 40px; }
-.nope-items { justify-content:space-between; }
-.nope-item { width:auto; flex:1 1 260px; text-align:left; border-top:2px solid #000; padding-top:16px; }
-a:focus-visible, button:focus-visible { outline:3px solid var(--pink); outline-offset:3px; }
-.sbar a.sbar-btn { white-space:nowrap; }
-@media(max-width:1024px) { .ordine-inner { grid-template-columns:1fr; gap:36px; } .rel-grid { grid-template-columns:1fr; } .form-card { position:static; } .caos { max-width:520px; } }
-@media(max-width:767px) {
-  .hero { background-image:linear-gradient(rgba(255,255,255,.62),rgba(255,255,255,.62)),url('/_assets/img/aura-on-tour.webp'); background-size:auto,760px auto; background-position:0 0,calc(50% + 190px) -90px; } .bolle { left:auto; right:-190px; width:330px; height:410px; opacity:.55; } .tour-incontro { font-size:23px; }
-  .hero-inner { padding:28px 20px 40px; } .hero-title { font-size:38px; }
-  .event-badge { border-radius:20px; gap:14px; } .badge-date { font-size:16px; }
-  .s-ordine,.s-relatori,.s-nope,.s-about { padding:48px 20px; } .sec-title,.nope-title { font-size:28px; }
-  .caos { height:330px; } .caos span { font-size:14px !important; padding:8px 12px; }
-  .rel { grid-template-columns:1fr; } .rel img { width:100%; height:260px; object-position:top; }
-  .s-parlano-inner { flex-direction:column; align-items:flex-start; } .parlano-logos { flex-wrap:wrap; }
-  .sbar { gap:12px; } .sbar-webinar { font-size:.85rem; letter-spacing:.02em; line-height:1.2; } .sbar-date { font-size:.75rem; }
+.f-closed .btn-submit { margin-top:22px; }
+
+.s-leve { background:var(--ink); color:#fff; padding:104px 40px; }
+.leve { list-style:none; display:grid; grid-template-columns:1fr 1fr; column-gap:72px; margin-top:48px; }
+.leve li { border-top:1px solid rgba(230,201,138,.55); padding:26px 0 34px; font-size:24px; font-weight:300; line-height:1.35; text-wrap:balance; }
+.leve .fine { font-weight:600; color:var(--oro); }
+
+.s-testo { background:#fff; padding:104px 40px; }
+.prosa { font-size:19px; line-height:1.6; }
+.prosa p+p { margin-top:18px; }
+
+.s-benefici { background:var(--grigio); padding:104px 40px; }
+.benefici { list-style:none; margin-top:44px; border-bottom:1px solid rgba(30,31,33,.25); }
+.benefici li { display:grid; grid-template-columns:5fr 7fr; gap:72px; border-top:1px solid rgba(30,31,33,.25); padding:26px 0; align-items:baseline; }
+.benefici h3 { font-size:22px; font-weight:700; line-height:1.25; letter-spacing:-.02em; text-wrap:balance; }
+.benefici p { font-size:18px; line-height:1.5; }
+.benefici li:last-child h3 { color:var(--rosa); }
+
+.s-programma { position:relative; overflow:clip; background:#14234A; color:#fff; padding:104px 40px; }
+.b-prog { right:max(-40px,calc(50% - 600px)); bottom:-30px; width:420px; height:520px; }
+.programma { list-style:none; margin:44px 0 34px; max-width:640px; }
+.programma li { display:grid; grid-template-columns:150px 1fr; gap:24px; border-top:1px solid rgba(230,201,138,.55); padding:24px 0; }
+.programma time { font-size:22px; font-weight:300; color:var(--oro); }
+.programma h3 { font-size:22px; font-weight:700; letter-spacing:-.02em; margin-bottom:6px; }
+.programma p { font-size:17px; line-height:1.5; }
+.luogo { font-size:17px; margin-bottom:30px; max-width:640px; }
+.cta { display:inline-block; background:#fff; color:var(--ink); font-size:16px; font-weight:700; padding:17px 30px; border-radius:3px; transition:background .2s; }
+.cta:hover { background:var(--oro); }
+
+.s-relatori { background:#fff; padding:104px 40px; }
+.rel-grid { display:grid; grid-template-columns:1fr 1fr; gap:56px; margin-top:44px; }
+.rel { display:grid; grid-template-columns:200px 1fr; gap:28px; align-items:center; }
+.rel img { width:200px; height:240px; object-fit:cover; object-position:top; background:#fff; border-radius:4px; }
+.rel h3 { font-size:24px; font-weight:800; letter-spacing:-.02em; }
+.rel .ruolo { font-size:15px; font-weight:600; color:var(--rosa); margin:6px 0 12px; line-height:1.4; }
+.rel p { font-size:16px; line-height:1.55; }
+
+.s-ide { background:var(--grigio); padding:88px 40px; }
+.s-parlano { padding:36px 40px; } .parlano-label { font-size:16px; text-transform:none; }
+.sbar { background:var(--ink); padding:14px 48px; }
+.sbar-webinar { letter-spacing:0; font-weight:600; line-height:1.25; } .sbar-date { text-transform:none; }
+.sbar a.sbar-btn { white-space:nowrap; background:var(--rosa); border-color:var(--rosa); font-weight:700; }
+a:focus-visible, button:focus-visible { outline:3px solid var(--rosa); outline-offset:3px; }
+@media(min-width:1025px) { .card-info { display:none; } .form-subtitle { margin-bottom:22px; } }
+@media(max-width:1024px) {
+  .hero-inner { grid-template-columns:1fr; gap:48px; } .form-card { max-width:560px; }
+  .due, .rel-grid { grid-template-columns:1fr; gap:32px; }
+  .b-prog { display:none; }
 }
-@media(prefers-reduced-motion:reduce) { .pulsating-circle::before,.pulsating-circle::after { animation:none; } }
+@media(max-width:767px) {
+  .hero { background-image:linear-gradient(rgba(255,255,255,.55),rgba(255,255,255,.55)),url('/_assets/img/aura-on-tour.webp'); background-size:auto,760px auto; background-position:0 0,calc(50% + 210px) -110px; }
+  .b-hero { left:auto; right:-245px; width:330px; height:400px; }
+  .hero-inner { padding:44px 20px 56px; } .hero-title { font-size:42px; } .hero-subtitle { font-size:18px; margin-bottom:30px; }
+  .fatti div { grid-template-columns:80px 1fr; }
+  .form-card { padding:28px 22px 30px; }
+  .s-leve,.s-testo,.s-benefici,.s-programma,.s-relatori { padding:64px 20px; } .s-ide { padding:56px 20px; }
+  .sec-title { font-size:32px; } .leve { grid-template-columns:1fr; margin-top:32px; } .leve li { font-size:21px; padding:20px 0 24px; }
+  .prosa { font-size:17px; } .benefici li { grid-template-columns:1fr; gap:8px; padding:22px 0; } .benefici p { font-size:17px; }
+  .programma li { grid-template-columns:1fr; gap:6px; }
+  .rel { grid-template-columns:110px 1fr; gap:18px; align-items:start; } .rel img { width:110px; height:140px; }
+  .s-parlano-inner { flex-direction:column; align-items:flex-start; } .parlano-logos { flex-wrap:wrap; }
+  .sbar { padding:10px 20px; gap:12px; } .sbar-webinar { font-size:.85rem; } .sbar-date { font-size:.75rem; }
+}
+@media(prefers-reduced-motion:reduce) { html { scroll-behavior:auto; } }
 </style>
 </head>
 <body>
@@ -354,39 +392,17 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
 <!-- HERO -->
 <section class="hero">
-    <svg class="bolle" aria-hidden="true" viewBox="0 0 450 560"><circle cx="275" cy="202" r="18" fill="none" stroke="#C99A2E" stroke-width="1.75"/><circle cx="365" cy="177" r="22" fill="none" stroke="#C99A2E" stroke-width="1.75"/><circle cx="286" cy="81" r="18" fill="none" stroke="#C99A2E" stroke-width="1.75"/><circle cx="172" cy="107" r="34" fill="none" stroke="#C99A2E" stroke-width="1.75"/><circle cx="243" cy="317" r="18" fill="none" stroke="#C99A2E" stroke-width="1.75"/><circle cx="320" cy="414" r="22" fill="none" stroke="#C99A2E" stroke-width="1.75"/><circle cx="332" cy="549" r="34" fill="none" stroke="#C99A2E" stroke-width="1.75"/><circle cx="72" cy="560" r="18" fill="none" stroke="#C99A2E" stroke-width="1.75"/><circle cx="106" cy="504" r="4" fill="none" stroke="#C99A2E" stroke-width="1.75"/><circle cx="378" cy="473" r="4" fill="none" stroke="#C99A2E" stroke-width="1.75"/><circle cx="241" cy="247" r="4" fill="none" stroke="#C99A2E" stroke-width="1.75"/><circle cx="94" cy="26" r="4" fill="#E6C15F"/><circle cx="416" cy="87" r="5" fill="none" stroke="#C99A2E" stroke-width="1.75"/><circle cx="29" cy="410" r="4" fill="none" stroke="#C99A2E" stroke-width="1.75"/><circle cx="128" cy="453" r="13" fill="none" stroke="#C99A2E" stroke-width="1.75"/><circle cx="267" cy="560" r="10" fill="#E6C15F"/><circle cx="356" cy="373" r="5" fill="none" stroke="#C99A2E" stroke-width="1.75"/><circle cx="96" cy="378" r="4" fill="none" stroke="#C99A2E" stroke-width="1.75"/><circle cx="43" cy="21" r="3" fill="none" stroke="#C99A2E" stroke-width="1.75"/><circle cx="409" cy="440" r="6" fill="#E6C15F"/><circle cx="27" cy="168" r="5" fill="none" stroke="#C99A2E" stroke-width="1.75"/><circle cx="39" cy="517" r="4" fill="none" stroke="#C99A2E" stroke-width="1.75"/><circle cx="69" cy="492" r="13" fill="none" stroke="#C99A2E" stroke-width="1.75"/><circle cx="386" cy="490" r="6" fill="#E6C15F"/><circle cx="64" cy="197" r="13" fill="none" stroke="#C99A2E" stroke-width="1.75"/><circle cx="171" cy="470" r="6" fill="none" stroke="#C99A2E" stroke-width="1.75"/><circle cx="408" cy="545" r="5" fill="none" stroke="#C99A2E" stroke-width="1.75"/><circle cx="230" cy="438" r="4" fill="#E6C15F"/><circle cx="58" cy="242" r="5" fill="none" stroke="#C99A2E" stroke-width="1.75"/><circle cx="316" cy="464" r="6" fill="none" stroke="#C99A2E" stroke-width="1.75"/><circle cx="239" cy="415" r="4" fill="none" stroke="#C99A2E" stroke-width="1.75"/><circle cx="207" cy="407" r="3" fill="#E6C15F"/><circle cx="421" cy="274" r="13" fill="none" stroke="#C99A2E" stroke-width="1.75"/><circle cx="222" cy="130" r="4" fill="none" stroke="#C99A2E" stroke-width="1.75"/></svg>
+  <svg class="bolle b-hero" aria-hidden="true" viewBox="0 0 450 640"><circle cx="214" cy="284" r="28" fill="none" stroke="#C99A2E" stroke-width="1.5"/><circle cx="71" cy="639" r="28" fill="none" stroke="#C99A2E" stroke-width="1.5"/><circle cx="307" cy="326" r="18" fill="none" stroke="#C99A2E" stroke-width="1.5"/><circle cx="294" cy="597" r="34" fill="none" stroke="#C99A2E" stroke-width="1.5"/><circle cx="168" cy="499" r="22" fill="none" stroke="#C99A2E" stroke-width="1.5"/><circle cx="35" cy="156" r="18" fill="none" stroke="#C99A2E" stroke-width="1.5"/><circle cx="231" cy="156" r="34" fill="none" stroke="#C99A2E" stroke-width="1.5"/><circle cx="353" cy="619" r="18" fill="none" stroke="#C99A2E" stroke-width="1.5"/><circle cx="362" cy="281" r="4" fill="none" stroke="#C99A2E" stroke-width="1.5"/><circle cx="49" cy="11" r="6" fill="none" stroke="#C99A2E" stroke-width="1.5"/><circle cx="58" cy="448" r="4" fill="none" stroke="#C99A2E" stroke-width="1.5"/><circle cx="242" cy="103" r="8" fill="#E6C15F"/><circle cx="80" cy="254" r="3" fill="none" stroke="#C99A2E" stroke-width="1.5"/><circle cx="249" cy="393" r="3" fill="none" stroke="#C99A2E" stroke-width="1.5"/><circle cx="182" cy="451" r="8" fill="none" stroke="#C99A2E" stroke-width="1.5"/><circle cx="23" cy="231" r="4" fill="#E6C15F"/><circle cx="430" cy="280" r="5" fill="none" stroke="#C99A2E" stroke-width="1.5"/><circle cx="415" cy="117" r="6" fill="none" stroke="#C99A2E" stroke-width="1.5"/><circle cx="358" cy="397" r="3" fill="none" stroke="#C99A2E" stroke-width="1.5"/><circle cx="174" cy="123" r="3" fill="#E6C15F"/><circle cx="233" cy="562" r="6" fill="none" stroke="#C99A2E" stroke-width="1.5"/><circle cx="29" cy="571" r="8" fill="none" stroke="#C99A2E" stroke-width="1.5"/><circle cx="54" cy="363" r="4" fill="none" stroke="#C99A2E" stroke-width="1.5"/><circle cx="44" cy="536" r="6" fill="#E6C15F"/><circle cx="322" cy="388" r="5" fill="none" stroke="#C99A2E" stroke-width="1.5"/><circle cx="100" cy="531" r="6" fill="none" stroke="#C99A2E" stroke-width="1.5"/><circle cx="310" cy="126" r="4" fill="none" stroke="#C99A2E" stroke-width="1.5"/><circle cx="421" cy="588" r="8" fill="#E6C15F"/><circle cx="167" cy="578" r="10" fill="none" stroke="#C99A2E" stroke-width="1.5"/><circle cx="105" cy="322" r="5" fill="none" stroke="#C99A2E" stroke-width="1.5"/><circle cx="404" cy="171" r="4" fill="none" stroke="#C99A2E" stroke-width="1.5"/><circle cx="114" cy="639" r="3" fill="#E6C15F"/><circle cx="116" cy="609" r="5" fill="none" stroke="#C99A2E" stroke-width="1.5"/><circle cx="439" cy="395" r="3" fill="none" stroke="#C99A2E" stroke-width="1.5"/></svg>
   <div class="hero-inner">
-
-    <!-- COLONNA SINISTRA -->
     <div>
-      <div class="event-badge">
-        <div class="pulsating-circle"></div>
-        <span class="badge-date"><b>20 Febbraio ore 9:00</b></span>
-        <span class="badge-label">Dal vivo in Franciacorta</span>
-      </div>
-
       <p class="tour-name">Ideandum on Tour</p>
-      <h1 class="hero-title">Ci sono cose che è bello <b>aprire insieme.</b></h1>
-      <h2 class="tour-incontro">Marketing per lo Studio Dentistico: <b>da dove cominciare?</b></h2>
-      <p class="hero-subtitle">Una mattina di marketing odontoiatrico in Franciacorta, per trenta ospiti.</p>
-
-      <div class="speakers-row">
-        <div class="speaker">
-          <img src="/_assets/img/Armida-Parigi.webp" alt="Armida Parigi">
-          <span class="speaker-name">Armida Parigi</span>
-        </div>
-        <div class="speaker">
-          <img src="/_assets/img/Franco_Valerio.jpg" alt="Franco Valerio">
-          <span class="speaker-name">Franco Valerio</span>
-        </div>
-      </div>
-
-      <div class="body-text">
-        <p><b>Una mattina per parlare del tuo studio, con calma</b></p>
-        <p>Far conoscere il proprio studio a nuovi pazienti è possibile, ma orientarsi tra tante proposte non è semplice. Per questo abbiamo pensato a una mattina diversa: un gruppo ristretto, una cantina della Franciacorta e il tempo di parlarne davvero.</p>
-        <p>Con Armida Parigi e Franco Valerio vedremo quali strade offre oggi il marketing odontoiatrico, quando hanno senso e da dove conviene cominciare. Poi continueremo a parlarne con un calice in mano.</p>
-      </div>
-
+      <h1 class="hero-title">Marketing per lo Studio Dentistico: <b>da dove cominciare?</b></h1>
+      <p class="hero-subtitle">Una mattina in cantina, in Franciacorta, per capire cosa serve davvero al tuo studio, quale passo fare per primo e cosa sistemare se hai già iniziato.</p>
+      <dl class="fatti">
+        <div><dt>Quando</dt><dd>Sabato 20 febbraio 2027, dalle 9:00 alle 12:00 circa</dd></div>
+        <div><dt>Dove</dt><dd>Cantina Le Marchesine, Via Vallosa 39/A, Passirano (Brescia)</dd></div>
+        <div><dt>Con</dt><dd>Armida Parigi e Franco Valerio</dd></div>
+      </dl>
     </div>
 
     <!-- FORM -->
@@ -489,36 +505,63 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   </div>
 </section>
 
-<!-- ARGOMENTI -->
-<section class="s-ordine">
-  <div class="ordine-inner">
-    <div class="caos" aria-hidden="true">
-      <span style="left:4%;top:6%;font-size:22px;transform:rotate(-9deg)">Social</span>
-      <span class="n" style="left:46%;top:1%;font-size:17px;transform:rotate(7deg)">Sito web</span>
-      <span class="p" style="left:26%;top:22%;font-size:30px;transform:rotate(4deg)">Google</span>
-      <span style="left:0;top:43%;font-size:17px;transform:rotate(11deg)">Recensioni</span>
-      <span style="left:41%;top:41%;font-size:18px;transform:rotate(-7deg)">Intelligenza artificiale</span>
-      <span class="n" style="left:8%;top:62%;font-size:24px;transform:rotate(-5deg)">Campagne</span>
-      <span class="p" style="left:58%;top:60%;font-size:18px;transform:rotate(10deg)">Video</span>
-      <span style="left:36%;top:80%;font-size:21px;transform:rotate(3deg)">Passaparola</span>
+<!-- LEVE -->
+<section class="s-leve">
+  <div class="wrap">
+    <h2 class="sec-title">Ti è mai capitato <b>di pensarlo?</b></h2>
+    <ul class="leve">
+      <li>“Lavoro bene, ma chi non mi conosce non può saperlo.”</li>
+      <li>“Ho già investito in marketing e non so dire che cosa mi abbia portato.”</li>
+      <li>“Troppi pazienti confrontano solo il prezzo.”</li>
+      <li>“Ricevo tante proposte e non so quale serva davvero al mio studio.”</li>
+      <li>“Lo studio va avanti, ma da qualche anno non cresce.”</li>
+      <li class="fine">Se ti riconosci anche in una sola di queste frasi, questa mattina è pensata per te.</li>
+    </ul>
+  </div>
+</section>
+
+<!-- DESCRIZIONE -->
+<section class="s-testo">
+  <div class="wrap due">
+    <h2 class="sec-title">Una mattina per parlare del tuo studio, <b>con calma</b></h2>
+    <div class="prosa">
+        <p>Far conoscere il proprio studio a nuovi pazienti è possibile, ma orientarsi tra tante proposte non è semplice. Per questo abbiamo pensato a una mattina diversa: un gruppo ristretto, una cantina della Franciacorta e il tempo di parlarne davvero.</p>
+        <p>Con Armida Parigi e Franco Valerio vedremo quali strade offre oggi il marketing odontoiatrico, quando hanno senso e da dove conviene cominciare.</p>
     </div>
-    <div>
-      <h2 class="sec-title">Le conversazioni che apriremo</h2>
-      <p class="sec-lead">Cinque temi che toccano da vicino ogni studio dentistico, da affrontare insieme e con esempi concreti.</p>
-      <ul class="punti">
-        <li><h3>Farti conoscere</h3><p>Come arrivare a chi cerca un dentista e ancora non sa di te.</p></li>
-        <li><h3>Capire che cosa funziona</h3><p>Che cosa ti ha portato davvero il marketing fatto finora, e come farlo rendere di più.</p></li>
-        <li><h3>Farti scegliere</h3><p>Per il tuo valore, e non solo per il prezzo.</p></li>
-        <li><h3>Valutare le proposte</h3><p>Quali meritano la tua attenzione, e quali possono aspettare.</p></li>
-        <li><h3>Ripartire</h3><p>Da dove cominciare quando lo studio va bene, ma non cresce più.</p></li>
-      </ul>
-    </div>
+  </div>
+</section>
+
+<!-- BENEFICI -->
+<section class="s-benefici">
+  <div class="wrap">
+    <h2 class="sec-title">Che cosa porterai <b>con te in studio</b></h2>
+    <ul class="benefici">
+      <li><h3>Un quadro chiaro delle strade possibili</h3><p>Sito, social, Google, campagne, intelligenza artificiale: a cosa servono e quando hanno senso.</p></li>
+      <li><h3>I criteri per valutare le proposte che ricevi</h3><p>Per riconoscere quelle adatte al tuo studio, ai tuoi obiettivi e al punto da cui parti.</p></li>
+      <li><h3>Un modo per capire che cosa funziona</h3><p>Come leggere i risultati delle attività già avviate, correggerle e farle rendere di più.</p></li>
+      <li><h3>L'esempio di chi è cresciuto</h3><p>Studi dentistici del territorio che hanno trovato la loro strada, raccontati da chi li ha affiancati.</p></li>
+      <li><h3>Il primo passo da cui cominciare</h3><p>Un punto di partenza concreto, anche se hai già iniziato e vuoi ripartire meglio.</p></li>
+    </ul>
+  </div>
+</section>
+
+<!-- PROGRAMMA -->
+<section class="s-programma">
+  <svg class="bolle b-prog" aria-hidden="true" viewBox="0 0 420 520"><circle cx="381" cy="84" r="28" fill="none" stroke="#C99A2E" stroke-width="1.5"/><circle cx="266" cy="454" r="36" fill="none" stroke="#C99A2E" stroke-width="1.5"/><circle cx="206" cy="399" r="36" fill="none" stroke="#C99A2E" stroke-width="1.5"/><circle cx="368" cy="479" r="28" fill="none" stroke="#C99A2E" stroke-width="1.5"/><circle cx="388" cy="315" r="36" fill="none" stroke="#C99A2E" stroke-width="1.5"/><circle cx="218" cy="516" r="16" fill="none" stroke="#C99A2E" stroke-width="1.5"/><circle cx="314" cy="367" r="16" fill="none" stroke="#C99A2E" stroke-width="1.5"/><circle cx="372" cy="141" r="16" fill="none" stroke="#C99A2E" stroke-width="1.5"/><circle cx="327" cy="198" r="22" fill="none" stroke="#C99A2E" stroke-width="1.5"/><circle cx="135" cy="47" r="10" fill="none" stroke="#C99A2E" stroke-width="1.5"/><circle cx="285" cy="328" r="8" fill="none" stroke="#C99A2E" stroke-width="1.5"/><circle cx="60" cy="304" r="10" fill="#E6C15F"/><circle cx="282" cy="277" r="3" fill="none" stroke="#C99A2E" stroke-width="1.5"/><circle cx="143" cy="213" r="10" fill="none" stroke="#C99A2E" stroke-width="1.5"/><circle cx="281" cy="243" r="6" fill="none" stroke="#C99A2E" stroke-width="1.5"/><circle cx="156" cy="516" r="6" fill="#E6C15F"/><circle cx="259" cy="331" r="3" fill="none" stroke="#C99A2E" stroke-width="1.5"/><circle cx="277" cy="405" r="4" fill="none" stroke="#C99A2E" stroke-width="1.5"/><circle cx="13" cy="395" r="5" fill="none" stroke="#C99A2E" stroke-width="1.5"/><circle cx="98" cy="58" r="8" fill="#E6C15F"/><circle cx="371" cy="409" r="8" fill="none" stroke="#C99A2E" stroke-width="1.5"/><circle cx="196" cy="262" r="13" fill="none" stroke="#C99A2E" stroke-width="1.5"/><circle cx="352" cy="118" r="4" fill="none" stroke="#C99A2E" stroke-width="1.5"/><circle cx="173" cy="205" r="13" fill="#E6C15F"/><circle cx="31" cy="497" r="8" fill="none" stroke="#C99A2E" stroke-width="1.5"/><circle cx="17" cy="156" r="5" fill="none" stroke="#C99A2E" stroke-width="1.5"/><circle cx="100" cy="298" r="5" fill="none" stroke="#C99A2E" stroke-width="1.5"/><circle cx="123" cy="131" r="13" fill="#E6C15F"/><circle cx="114" cy="516" r="10" fill="none" stroke="#C99A2E" stroke-width="1.5"/><circle cx="253" cy="150" r="6" fill="none" stroke="#C99A2E" stroke-width="1.5"/><circle cx="180" cy="230" r="5" fill="none" stroke="#C99A2E" stroke-width="1.5"/><circle cx="78" cy="463" r="5" fill="#E6C15F"/><circle cx="54" cy="438" r="3" fill="none" stroke="#C99A2E" stroke-width="1.5"/><circle cx="357" cy="234" r="10" fill="none" stroke="#C99A2E" stroke-width="1.5"/><circle cx="338" cy="396" r="10" fill="none" stroke="#C99A2E" stroke-width="1.5"/><circle cx="310" cy="99" r="8" fill="#E6C15F"/></svg>
+  <div class="wrap">
+    <h2 class="sec-title">La mattina in cantina</h2>
+    <ol class="programma">
+      <li><time>9:00</time><div><h3>L'incontro</h3><p>Marketing per lo Studio Dentistico: da dove cominciare? Con Armida Parigi e Franco Valerio.</p></div></li>
+      <li><time>12:00 circa</time><div><h3>La degustazione</h3><p>Vini della Franciacorta, per conoscerci e continuare il confronto.</p></div></li>
+    </ol>
+    <p class="luogo">Cantina Le Marchesine, Via Vallosa 39/A, Passirano (Brescia)</p>
+    <a class="cta" href="#form">Prenota il tuo posto</a>
   </div>
 </section>
 
 <!-- RELATORI -->
 <section class="s-relatori">
-  <div class="rel-inner">
+  <div class="wrap">
     <h2 class="sec-title">Chi troverai in Franciacorta</h2>
     <div class="rel-grid">
       <article class="rel">
@@ -533,31 +576,13 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   </div>
 </section>
 
-<!-- TI ASPETTIAMO SE -->
-<section class="s-nope">
-  <div class="nope-inner">
-    <h2 class="nope-title">Ti aspettiamo se:</h2>
-    <div class="nope-items">
-      <div class="nope-item">Vuoi cominciare a fare marketing per il tuo studio e scegliere bene il primo passo</div>
-      <div class="nope-item">Hai già avviato qualche attività e vuoi capire come farla rendere di più</div>
-      <div class="nope-item">Vuoi parlarne di persona con chi lavora ogni giorno accanto agli studi dentistici</div>
-    </div>
-  </div>
-</section>
-
 <!-- ABOUT IDEANDUM -->
-<section class="s-about">
-  <div class="s-about-inner">
-    <div class="about-img-card"></div>
-    <div class="about-text-card">
-      <div class="about-logo">
-        <img src="https://ideandum.com/wp-content/uploads/2024/06/Ideandum-logo.png.webp" alt="Ideandum">
-      </div>
-      <div class="about-text">
-        <p><b>Dal 2013 ci occupiamo esclusivamente di marketing odontoiatrico.</b></p>
-        <p>In questi anni abbiamo affiancato oltre 1.500 studi dentistici in tutta Italia, e abbiamo visto da vicino cosa aiuta davvero uno studio a farsi conoscere e a crescere.</p>
-        <p>Con Ideandum on Tour portiamo questa esperienza nelle città, per parlarne di persona con chi lo studio lo vive ogni giorno.</p>
-      </div>
+<section class="s-ide">
+  <div class="wrap due">
+    <h2 class="sec-title">Dal 2013, solo marketing odontoiatrico</h2>
+    <div class="prosa">
+      <p>In questi anni abbiamo affiancato oltre 1.500 studi dentistici in tutta Italia, e abbiamo visto da vicino cosa aiuta davvero uno studio a farsi conoscere e a crescere.</p>
+      <p>Con Ideandum on Tour portiamo questa esperienza sul territorio, per parlarne di persona con chi lo studio lo vive ogni giorno.</p>
     </div>
   </div>
 </section>

@@ -18,7 +18,7 @@ import re
 import sys
 from pathlib import Path
 
-from genera_landing import MESI, ROOT, WEBHOOK_UNICO, motivi, paragrafi, relatori, testo
+from genera_landing import MESI, ROOT, WEBHOOK_UNICO, paragrafi, testo
 
 GIORNI = ["Lunedì", "Martedì", "Mercoledì", "Giovedì", "Venerdì", "Sabato", "Domenica"]
 CHIUSO = """      <div class="f-closed">
@@ -56,19 +56,24 @@ def genera(p: Path) -> Path:
         f'      <article class="rel">\n        <img src="{e(r["foto"])}" alt="{e(r["nome"])}">\n'
         f'        <div><h3>{e(r["nome"])}</h3><p class="ruolo">{e(r["ruolo"])}</p><p>{testo(r["bio"])}</p></div>\n'
         "      </article>" for r in d["relatori"])
-    punti = "\n".join(
-        f'        <li><h3>{testo(a["titolo"])}</h3><p>{testo(a["descrizione"])}</p></li>' for a in d["argomenti"])
+    leve = "\n".join(f'      <li>{testo(x)}</li>' for x in d["leve"])
+    benefici = "\n".join(
+        f'      <li><h3>{testo(a["titolo"])}</h3><p>{testo(a["descrizione"])}</p></li>' for a in d["benefici"])
+    programma = "\n".join(
+        f'      <li><time>{e(a["ora"])}</time><div><h3>{testo(a["titolo"])}</h3><p>{testo(a["descrizione"])}</p></div></li>'
+        for a in d["programma"])
 
     valori = {
         "ROBOTS": "" if aperte else '<meta name="robots" content="noindex">',
         "TITOLO_PAGINA": e(d["titolo_pagina"]), "META_DESCRIPTION": e(d["meta_description"]),
         "CITTA": e(d["citta"]), "LUOGO": e(d.get("luogo") or "a " + d["citta"]), "QUANDO": e(quando), "QUANDO_CARD": e(quando_card), "DOVE": e(dove),
-        "TITOLO": testo(d["titolo"]), "NOME_INCONTRO": f'<h2 class="tour-incontro">{testo(d["nome_incontro"])}</h2>' if d.get("nome_incontro") else "",
-        "TITOLO_BARRA": e((d.get("nome_incontro") or d["titolo"]).replace("**", "")),
-        "POSTI": e(d.get("posti") or "Ingresso gratuito, posti limitati"), "SOTTOTITOLO": testo(d["sottotitolo"]),
-        "RELATORI": relatori(d["relatori"]), "RELATORI_SCHEDE": schede, "TESTO": paragrafi(d["testo"]),
-        "TITOLO_ARGOMENTI": testo(d["titolo_argomenti"]), "INTRO_ARGOMENTI": testo(d["intro_argomenti"]),
-        "ARGOMENTI": punti, "MOTIVI": motivi(d["motivi"]),
+        "TITOLO": testo(d["titolo"]), "SOTTOTITOLO": testo(d["sottotitolo"]),
+        "TITOLO_BARRA": e(d["titolo"].replace("**", "")),
+        "POSTI": e(d.get("posti") or "Ingresso gratuito, posti limitati"),
+        "CON": e(" e ".join(r["nome"] for r in d["relatori"])), "RELATORI_SCHEDE": schede,
+        "TITOLO_LEVE": testo(d["titolo_leve"]), "LEVE": leve, "CHIUSURA_LEVE": testo(d["chiusura_leve"]),
+        "TITOLO_TESTO": testo(d["titolo_testo"]), "TESTO": paragrafi(d["testo"]),
+        "TITOLO_BENEFICI": testo(d["titolo_benefici"]), "BENEFICI": benefici, "PROGRAMMA": programma,
         "CHIUSO": "" if aperte else CHIUSO, "FORM_HIDDEN": "" if aperte else " hidden",
         "WEBHOOK_URL": d["webhook_url"].replace("'", "") if aperte else "",
         "EVENT_ID": d["event_id"].replace("'", "’"),
